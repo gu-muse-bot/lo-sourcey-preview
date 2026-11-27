@@ -1,0 +1,7 @@
+{
+  "name": "lo-sourcey-preview",
+  "private": true,
+  "devDependencies": {
+    "sourcey": "3.9.5"
+  }
+}
