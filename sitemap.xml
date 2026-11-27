@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://lo.samber.dev/</loc></url>
+  <url><loc>https://lo.samber.dev/reference/package-root.html</loc></url>
+  <url><loc>https://lo.samber.dev/reference/pkg-internal-constraints.html</loc></url>
+  <url><loc>https://lo.samber.dev/reference/pkg-internal-xrand.html</loc></url>
+  <url><loc>https://lo.samber.dev/reference/pkg-internal-xtime.html</loc></url>
+  <url><loc>https://lo.samber.dev/reference/pkg-it.html</loc></url>
+  <url><loc>https://lo.samber.dev/reference/pkg-mutable.html</loc></url>
+  <url><loc>https://lo.samber.dev/reference/pkg-parallel.html</loc></url>
+  <url><loc>https://lo.samber.dev/reference.html</loc></url>
+</urlset>

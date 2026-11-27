@@ -1,0 +1,1 @@
+[["Until","/reference/pkg-internal-xtime.html#func-Until",1,1],["Types","#types",1,1],["Clock","#type-Clock",1,1],["FakeClock","#type-FakeClock",1,1],["RealClock","#type-RealClock",1,1],["func NewFakeClock() *FakeClock","#func-NewFakeClock",3,1],["func NewFakeClockAt(t time.Time) *FakeClock","#func-NewFakeClockAt",3,1],["func NewRealClock() *RealClock","#func-NewRealClock",3,1]]

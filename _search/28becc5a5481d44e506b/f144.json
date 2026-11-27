@@ -1,0 +1,1 @@
+[["Functions","/reference/pkg-internal-xrand.html#functions",1,1],["Int64","#func-Int64",1,1],["IntN","#func-IntN",1,1],["Shuffle","#func-Shuffle",1,1],["func Int64() int64","#func-Int64",3,1],["func IntN(n int) int","#func-IntN",3,1],["func Shuffle(n int, swap func(i, j int))","#func-Shuffle",3,1],["internal/xtime","/reference/pkg-internal-xtime.html",0,1]]

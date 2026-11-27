@@ -1,0 +1,77 @@
+{
+  "/index.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "<https://lo.samber.dev/>; rel=\"canonical\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\""
+  },
+  "/reference/package-root.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "<https://lo.samber.dev/reference/package-root.html>; rel=\"canonical\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\""
+  },
+  "/reference/pkg-internal-constraints.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "<https://lo.samber.dev/reference/pkg-internal-constraints.html>; rel=\"canonical\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\""
+  },
+  "/reference/pkg-internal-xrand.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "<https://lo.samber.dev/reference/pkg-internal-xrand.html>; rel=\"canonical\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\""
+  },
+  "/reference/pkg-internal-xtime.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "<https://lo.samber.dev/reference/pkg-internal-xtime.html>; rel=\"canonical\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\""
+  },
+  "/reference/pkg-it.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "<https://lo.samber.dev/reference/pkg-it.html>; rel=\"canonical\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\""
+  },
+  "/reference/pkg-mutable.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "<https://lo.samber.dev/reference/pkg-mutable.html>; rel=\"canonical\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\""
+  },
+  "/reference/pkg-parallel.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "<https://lo.samber.dev/reference/pkg-parallel.html>; rel=\"canonical\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\""
+  },
+  "/reference.md": {
+    "Content-Type": "text/markdown; charset=utf-8",
+    "Link": "<https://lo.samber.dev/reference.html>; rel=\"canonical\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\""
+  },
+  "/documents.json": {
+    "Content-Type": "application/json; charset=utf-8"
+  },
+  "/llms.txt": {
+    "Content-Type": "text/plain; charset=utf-8"
+  },
+  "/llms-full.txt": {
+    "Content-Type": "text/plain; charset=utf-8"
+  },
+  "/": {
+    "Link": "<https://lo.samber.dev/index.md>; rel=\"alternate\"; type=\"text/markdown\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/reference/package-root.html": {
+    "Link": "<https://lo.samber.dev/reference/package-root.md>; rel=\"alternate\"; type=\"text/markdown\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/reference/pkg-internal-constraints.html": {
+    "Link": "<https://lo.samber.dev/reference/pkg-internal-constraints.md>; rel=\"alternate\"; type=\"text/markdown\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/reference/pkg-internal-xrand.html": {
+    "Link": "<https://lo.samber.dev/reference/pkg-internal-xrand.md>; rel=\"alternate\"; type=\"text/markdown\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/reference/pkg-internal-xtime.html": {
+    "Link": "<https://lo.samber.dev/reference/pkg-internal-xtime.md>; rel=\"alternate\"; type=\"text/markdown\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/reference/pkg-it.html": {
+    "Link": "<https://lo.samber.dev/reference/pkg-it.md>; rel=\"alternate\"; type=\"text/markdown\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/reference/pkg-mutable.html": {
+    "Link": "<https://lo.samber.dev/reference/pkg-mutable.md>; rel=\"alternate\"; type=\"text/markdown\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/reference/pkg-parallel.html": {
+    "Link": "<https://lo.samber.dev/reference/pkg-parallel.md>; rel=\"alternate\"; type=\"text/markdown\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/reference.html": {
+    "Link": "<https://lo.samber.dev/reference.md>; rel=\"alternate\"; type=\"text/markdown\", <https://lo.samber.dev/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  },
+  "/404.html": {
+    "Link": "<https://lo.samber.dev/llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  }
+}

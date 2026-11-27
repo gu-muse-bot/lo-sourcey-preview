@@ -1,0 +1,16 @@
+# lo
+
+## Docs
+
+- [lo — Type-safe utilities for Go](https://lo.samber.dev/index.md): A Lodash-style utility library for Go with generics. Full API reference generated from source.
+
+## API Reference
+
+- [github.com/samber/lo](https://lo.samber.dev/reference/package-root.md): github.com/samber/lo
+- [internal/constraints](https://lo.samber.dev/reference/pkg-internal-constraints.md): Package constraints defines a set of useful constraints to be used with type parameters.
+- [internal/xrand](https://lo.samber.dev/reference/pkg-internal-xrand.md): github.com/samber/lo/internal/xrand
+- [internal/xtime](https://lo.samber.dev/reference/pkg-internal-xtime.md): github.com/samber/lo/internal/xtime
+- [it](https://lo.samber.dev/reference/pkg-it.md): github.com/samber/lo/it
+- [mutable](https://lo.samber.dev/reference/pkg-mutable.md): github.com/samber/lo/mutable
+- [parallel](https://lo.samber.dev/reference/pkg-parallel.md): github.com/samber/lo/parallel
+- [API Reference](https://lo.samber.dev/reference.md): Go API for github.com/samber/lo across 7 packages.
